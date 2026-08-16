@@ -2,6 +2,10 @@
 
 A modern and responsive GitHub profile explorer built with React and the GitHub REST API. Search for GitHub users, explore their profile information, and browse their latest repositories through a clean and interactive interface.
 
+## 🌐 Live Demo
+
+[View GitHub Explorer](https://github-explorer1-red.vercel.app/)
+
 ## ✨ Features
 
 - 🔎 Search GitHub users by username
